@@ -55,3 +55,14 @@ La estética mezcla tres registros:
 - **sistema de evidencia**: colores diferenciados para fuente, investigación, interpretación y corrección.
 
 El objetivo no es que el lector “consuma” la página, sino que pueda detenerse, contrastar y volver sobre las ideas.
+
+## Edición v3 — ampliación del marco
+
+La nueva edición utiliza cuatro tradiciones adicionales como lentes de análisis:
+
+- **Maquiavelo**: contingencia, virtù/fortuna, reputación, alianzas e instituciones.
+- **Baltasar Gracián**: prudencia, medida, oportunidad, reserva y reputación.
+- **Teoría de juegos**: alternativas, señales, compromiso, repetición y coordinación.
+- **Poder organizativo/corporativo**: agenda, control de incertidumbre, dependencia, redes y reglas.
+
+Estas conexiones son **síntesis editoriales comparativas**. La web evita presentar equivalencias históricas falsas entre autores o atribuirles las fórmulas y diagramas creados para esta edición.

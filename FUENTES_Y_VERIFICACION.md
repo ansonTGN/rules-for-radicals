@@ -150,3 +150,26 @@ HIPÓTESIS POLÍTICA
 ```
 
 Cuanto más abajo se encuentre una afirmación, mayor debe ser la evidencia necesaria antes de presentarla como explicación causal.
+
+---
+
+## Ampliación v3: clásicos y teoría estratégica
+
+La v3 añade Maquiavelo, Baltasar Gracián y teoría de juegos para ampliar la utilidad práctica del sitio. El tratamiento sigue estas reglas:
+
+1. **No se equipara Maquiavelo con “maquiavelismo” vulgar.** Se usa como lente sobre contingencia, adaptación, reputación, alianzas e instituciones.
+2. **No se presenta a Gracián como manual de manipulación.** Se utiliza su tradición de prudencia para analizar oportunidad, autocontrol, reputación y reserva.
+3. **Las fórmulas de “ventaja negociadora” y los diagramas de juego son pedagógicos.** No se atribuyen como teoremas a Schelling, Nash, Axelrod ni a otro autor concreto.
+4. **La anatomía de cinco capas es una síntesis editorial.** Reúne problemas compatibles con Lukes, French & Raven, Crozier/Friedberg, Pfeffer y literatura de organización, pero no reproduce un modelo canónico único.
+5. **Las aplicaciones a activismo, política y empresa son marcos de diagnóstico.** Se evita convertirlas en instrucciones de acoso, desinformación, coerción ilegítima o deshumanización.
+
+Referencias añadidas a la bibliografía de la web:
+
+- Niccolò Machiavelli, *Il Principe* y *Discorsi sopra la prima deca di Tito Livio*.
+- Baltasar Gracián, *Oráculo manual y arte de prudencia*.
+- Thomas C. Schelling, *The Strategy of Conflict*.
+- Robert Axelrod, *The Evolution of Cooperation*.
+- Steven Lukes, *Power: A Radical View*.
+- Michel Crozier & Erhard Friedberg, *L’acteur et le système*.
+- Jeffrey Pfeffer, *Managing with Power* y *Power*.
+- Elinor Ostrom, *Governing the Commons*.

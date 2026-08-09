@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" role="img" aria-labelledby="t d">
+<title id="t">Ciclo práctico de construcción de poder</title><desc id="d">Ciclo en ocho fases: observar, mapear, organizar, elegir terreno, señalizar, negociar, institucionalizar y aprender.</desc>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#98a1b0"/></marker></defs>
+<rect width="1200" height="660" rx="34" fill="#f6f2e8"/>
+<text x="70" y="70" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800" fill="#2a7f62">CICLO OPERATIVO</text>
+<text x="70" y="116" font-family="Georgia,serif" font-size="37" font-weight="700" fill="#172032">El poder sostenible es un ciclo, no un golpe.</text>
+<circle cx="500" cy="405" r="196" fill="#fffdf8" stroke="#d4cec0" stroke-width="2"/>
+<circle cx="500" cy="405" r="105" fill="#0f1d3f"/>
+<text x="500" y="382" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="800" fill="#5ce5ed">PODER</text>
+<text x="500" y="420" text-anchor="middle" font-family="Georgia,serif" font-size="25" font-weight="700" fill="#fff">capacidad</text>
+<text x="500" y="451" text-anchor="middle" font-family="Georgia,serif" font-size="25" font-weight="700" fill="#fff">que perdura</text>
+<g font-family="Inter,Arial,sans-serif" text-anchor="middle" font-weight="800">
+<g transform="translate(500,178)"><circle r="52" fill="#fff" stroke="#17b7c7" stroke-width="4"/><text y="-4" font-size="15" fill="#172032">1 · OBSERVAR</text><text y="18" font-size="11" fill="#667085">hechos e intereses</text></g>
+<g transform="translate(680,245)"><circle r="52" fill="#fff" stroke="#17b7c7" stroke-width="4"/><text y="-4" font-size="15" fill="#172032">2 · MAPEAR</text><text y="18" font-size="11" fill="#667085">actores y dependencias</text></g>
+<g transform="translate(735,420)"><circle r="52" fill="#fff" stroke="#2a7f62" stroke-width="4"/><text y="-4" font-size="15" fill="#172032">3 · ORGANIZAR</text><text y="18" font-size="11" fill="#667085">relaciones y líderes</text></g>
+<g transform="translate(640,565)"><circle r="52" fill="#fff" stroke="#2a7f62" stroke-width="4"/><text y="-4" font-size="15" fill="#172032">4 · TERRENO</text><text y="18" font-size="11" fill="#667085">asimetría favorable</text></g>
+<g transform="translate(360,565)"><circle r="52" fill="#fff" stroke="#ee6c20" stroke-width="4"/><text y="-4" font-size="15" fill="#172032">5 · SEÑAL</text><text y="18" font-size="11" fill="#667085">capacidad creíble</text></g>
+<g transform="translate(265,420)"><circle r="52" fill="#fff" stroke="#ee6c20" stroke-width="4"/><text y="-4" font-size="15" fill="#172032">6 · NEGOCIAR</text><text y="18" font-size="11" fill="#667085">acuerdo y salida</text></g>
+<g transform="translate(320,245)"><circle r="52" fill="#fff" stroke="#9b741a" stroke-width="4"/><text y="-4" font-size="15" fill="#172032">7 · FIJAR</text><text y="18" font-size="11" fill="#667085">reglas y recursos</text></g>
+</g>
+<g fill="none" stroke="#98a1b0" stroke-width="2" marker-end="url(#a)"><path d="M548 198 C590 205 624 218 646 232"/><path d="M713 286 C727 321 735 348 735 367"/><path d="M715 461 C695 502 674 530 662 542"/><path d="M588 584 C522 606 438 606 412 584"/><path d="M338 542 C318 520 287 478 281 461"/><path d="M265 367 C266 331 278 292 286 286"/><path d="M354 232 C396 202 447 190 452 198"/></g>
+<g transform="translate(840,220)" font-family="Inter,Arial,sans-serif"><rect width="290" height="285" rx="22" fill="#fffdf8" stroke="#d4cec0"/><rect width="9" height="285" rx="5" fill="#2a7f62"/><text x="32" y="45" font-size="17" font-weight="800" fill="#2a7f62">8 · APRENDER</text><text x="32" y="84" font-size="22" font-weight="800" fill="#172032">Después de cada ciclo:</text><text x="32" y="124" font-size="15" fill="#667085">¿Qué capacidad quedó?</text><text x="32" y="155" font-size="15" fill="#667085">¿Qué dependencia cambió?</text><text x="32" y="186" font-size="15" fill="#667085">¿Qué actor cambió de conducta?</text><text x="32" y="217" font-size="15" fill="#667085">¿Qué regla quedó fijada?</text><text x="32" y="252" font-size="14" font-weight="700" fill="#2a7f62">Reinicia con mejor información.</text></g>
+</svg>

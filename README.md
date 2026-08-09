@@ -1,26 +1,34 @@
-# Evolución y vigencia de *Rules for Radicals* — Web editorial v2
+# Atlas práctico del poder — Web editorial v3
 
-Web estática en español preparada para **GitHub + Netlify**. La edición amplía el ensayo anterior con el nuevo dossier `Power_Building_Blueprint.pdf` y reorganiza el argumento alrededor de una pregunta central:
+Web estática en español preparada para **GitHub + Netlify**. La edición v3 amplía el estudio de *Rules for Radicals* para convertirlo en una referencia práctica e intelectual sobre poder social, político y corporativo.
 
-> ¿Cómo evolucionó el problema de Alinsky —construir poder con pocos recursos— desde la táctica comunitaria de 1971 hasta los modelos contemporáneos de liderazgo, organización, redes y poder sostenible?
+La pregunta central ya no es sólo «¿cómo presionar a un actor más poderoso?», sino:
 
-## Qué contiene esta versión
+> **¿Cómo leer una estructura de poder, construir capacidad, negociar desde mejores alternativas y transformar una victoria puntual en una posición sostenible?**
 
-- Lectura profunda de *Rules for Radicals* más allá de las trece reglas.
-- Siete mecanismos que permiten comprender el sistema táctico sin convertirlo en una lista de consignas.
-- **Sección de control de calidad factual** para separar hechos, investigación, interpretación y correcciones.
-- Evolución 1971 → 2026: IAF/Chambers, Marshall Ganz, Hahrie Han, Jane McAlevey, Bennett & Segerberg, Zeynep Tufekci, Han/McKenna/Oyakawa y desarrollos recientes sobre protesta.
-- Diferencia entre **mobilizing** y **organizing**.
-- Narrativa pública: *Story of Self / Story of Us / Story of Now*.
-- Modelo híbrido: capa digital + relacional + organizativa.
-- Modelo conceptual de **poder sostenible**: `(P × R × L × O × S × A × I) × E`.
-- Matriz 1971 → 2026 revisada para evitar oposiciones históricas demasiado simples.
-- Filtro de legitimidad democrática.
-- Galería completa de los **dos dossiers visuales**:
-  - `The_Alinsky_Protocol.pdf` — 14 páginas.
-  - `Power_Building_Blueprint.pdf` — 12 páginas.
-- Bibliografía razonada con enlaces a editoriales, universidades y publicaciones académicas.
-- Tema claro/oscuro, progreso de lectura, animaciones discretas y diseño responsive.
+## Cinco lentes estratégicas
+
+La web superpone, sin confundirlas, cinco tradiciones:
+
+1. **Maquiavelo** — contingencia, virtù, fortuna, reputación, alianzas e instituciones.
+2. **Baltasar Gracián** — prudencia, oportunidad, autocontrol, reputación, reserva y margen de maniobra.
+3. **Teoría de juegos** — incentivos, alternativas, señales, compromisos creíbles, repetición, coordinación y escalada.
+4. **Saul Alinsky** — organización, asimetría, selección del terreno, presión y negociación.
+5. **Organizing contemporáneo** — relaciones, liderazgo distribuido, estructura, medición, aprendizaje e institucionalización.
+
+## Novedades v3
+
+- Nuevo **mapa visual de cinco lentes**.
+- Nueva **anatomía multidimensional del poder**: recursos, agenda, dependencia/información, legitimidad y reglas.
+- Sección específica de **teoría de juegos aplicada al poder**.
+- Matriz práctica para **activismo, política y poder corporativo**.
+- **Diagnóstico interactivo** de cuellos de botella estratégicos.
+- Ciclo operativo: observar → mapear → organizar → elegir terreno → señalizar → negociar → fijar → aprender.
+- Ocho preguntas de campo para analizar una situación antes de actuar.
+- Bibliografía ampliada con Maquiavelo, Gracián, Schelling, Axelrod, Lukes, Crozier/Friedberg, Pfeffer y Ostrom.
+- Cuatro nuevos diagramas SVG propios en `assets/diagrams/`.
+- Diseño visual ampliado y reglas de impresión.
+- Se conserva el análisis crítico y la galería completa de los dos dossiers aportados.
 
 ## Estructura
 
@@ -36,65 +44,63 @@ Web estática en español preparada para **GitHub + Netlify**. La edición ampl�
 ├── README.md
 ├── CONTENT_NOTES.md
 ├── FUENTES_Y_VERIFICACION.md
+├── POWER_PLAYBOOK.md
+├── CHANGELOG_V3.md
 └── assets/
     ├── The_Alinsky_Protocol.pdf
     ├── Power_Building_Blueprint.pdf
     ├── images/          # 14 páginas del primer dossier
-    └── blueprint/       # 12 páginas del nuevo dossier
+    ├── blueprint/       # 12 páginas del nuevo dossier
+    └── diagrams/        # gráficos conceptuales v3
 ```
 
 No utiliza Node, npm, frameworks ni proceso de compilación.
 
 ## Probar localmente
 
-Desde la carpeta del proyecto:
-
 ```bash
-python3 -m http.server 8080
+python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
 Abrir:
 
 ```text
-http://localhost:8080
+http://127.0.0.1:8080
 ```
 
-## Crear el repositorio GitHub
+## Publicación GitHub + Netlify
+
+El repositorio previsto es:
+
+```text
+https://github.com/ansonTGN/rules-for-radicals
+```
+
+Una vez verificada la web local:
 
 ```bash
-git init
+git status
 git add .
-git commit -m "Publica edición v2: Alinsky, organizing y poder sostenible"
-git branch -M main
-
-gh repo create alinsky-poder-organizacion --public --source=. --remote=origin --push
+git commit -m "Amplía la web con Maquiavelo, Gracián, teoría de juegos y manual práctico"
+git push origin main
 ```
 
-Si el repositorio ya existe:
+En Netlify:
 
-```bash
-git remote add origin https://github.com/TU_USUARIO/alinsky-poder-organizacion.git
-git push -u origin main
-```
+- Production branch: `main`
+- Base directory: vacío
+- Build command: vacío
+- Publish directory: `.`
 
-## Publicar en Netlify
-
-1. En Netlify: **Add new site → Import an existing project**.
-2. Seleccionar GitHub y el repositorio.
-3. Netlify leerá `netlify.toml`.
-4. **Build command:** ninguno.
-5. **Publish directory:** `.`
-6. Publicar.
-
-Después, cada `git push` a la rama vinculada actualizará la web.
+`netlify.toml` ya contiene la configuración necesaria.
 
 ## Criterio editorial
 
-Los dossiers son fuentes aportadas por el autor del proyecto y se muestran íntegramente como material visual. No se asume que cada afirmación contenida en ellos sea verdadera. La web utiliza cuatro etiquetas conceptuales:
+La web distingue cuatro niveles:
 
-- **FUENTE PRIMARIA** — afirmación rastreable a la obra estudiada.
-- **INVESTIGACIÓN** — respaldada por literatura académica o institucional posterior.
-- **INTERPRETACIÓN** — hipótesis o lectura que requiere argumentación adicional.
-- **CORRECCIÓN** — formulación del dossier que necesita modificación factual o atribucional.
+- **FUENTE PRIMARIA** — material atribuible directamente a la obra estudiada.
+- **INVESTIGACIÓN** — literatura académica o institucional posterior.
+- **INTERPRETACIÓN** — síntesis o lectura argumentada.
+- **CORRECCIÓN** — formulación del material aportado que requiere precisión factual.
 
-Los detalles del control de calidad están en `FUENTES_Y_VERIFICACION.md`.
+Los nuevos diagramas y fórmulas de v3 son **modelos editoriales de síntesis**, no teorías originales atribuidas a Maquiavelo, Gracián, Alinsky ni a un autor de teoría de juegos concreto.

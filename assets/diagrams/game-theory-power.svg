@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Teoría de juegos aplicada al poder</title><desc id="d">Matriz de cooperación y confrontación que destaca repetición, reputación, opciones externas y compromisos creíbles.</desc>
+<rect width="1200" height="720" rx="34" fill="#0f1d3f"/>
+<text x="70" y="80" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800" fill="#5ce5ed">TEORÍA DE JUEGOS · MAPA ESTRATÉGICO</text>
+<text x="70" y="132" font-family="Georgia,serif" font-size="39" font-weight="700" fill="#ffffff">No preguntes sólo «¿qué quiero?».</text>
+<text x="70" y="178" font-family="Georgia,serif" font-size="39" font-weight="700" fill="#ffffff">Pregunta «¿qué equilibrio estoy creando?».</text>
+<g transform="translate(60,235)" font-family="Inter,Arial,sans-serif">
+<text x="485" y="0" text-anchor="middle" font-size="17" font-weight="800" fill="#b9c7da">OTRO ACTOR</text>
+<text x="400" y="38" text-anchor="middle" font-size="16" fill="#5ce5ed">COOPERA</text><text x="715" y="38" text-anchor="middle" font-size="16" fill="#ff9b5d">CONFRONTA</text>
+<text transform="translate(8,245) rotate(-90)" text-anchor="middle" font-size="17" font-weight="800" fill="#b9c7da">TÚ / TU ORGANIZACIÓN</text>
+<text x="112" y="145" text-anchor="middle" font-size="16" fill="#5ce5ed">COOPERA</text><text x="112" y="355" text-anchor="middle" font-size="16" fill="#ff9b5d">CONFRONTA</text>
+<g transform="translate(180,65)">
+  <rect width="300" height="180" rx="18" fill="#173b46" stroke="#5ce5ed" stroke-opacity=".45"/><text x="25" y="42" font-size="20" font-weight="800" fill="#ffffff">COOPERACIÓN ESTABLE</text><text x="25" y="78" font-size="16" fill="#cceef0">Intercambio repetido.</text><text x="25" y="106" font-size="16" fill="#cceef0">Reputación y reciprocidad.</text><text x="25" y="145" font-size="14" font-weight="700" fill="#5ce5ed">CLAVE: horizonte largo</text>
+  <rect x="315" width="300" height="180" rx="18" fill="#402b2a" stroke="#ff9b5d" stroke-opacity=".55"/><text x="340" y="42" font-size="20" font-weight="800" fill="#ffffff">EXPLOTACIÓN / CESIÓN</text><text x="340" y="78" font-size="16" fill="#edd5cf">Si uno coopera sin alternativa,</text><text x="340" y="106" font-size="16" fill="#edd5cf">su dependencia aumenta.</text><text x="340" y="145" font-size="14" font-weight="700" fill="#ff9b5d">CLAVE: outside option</text>
+  <rect y="195" width="300" height="180" rx="18" fill="#1a314b" stroke="#8ab4f8" stroke-opacity=".45"/><text x="25" y="237" font-size="20" font-weight="800" fill="#ffffff">PRESIÓN / NEGOCIACIÓN</text><text x="25" y="273" font-size="16" fill="#d7e4f4">La presión puede mejorar</text><text x="25" y="301" font-size="16" fill="#d7e4f4">el acuerdo si abre una salida.</text><text x="25" y="340" font-size="14" font-weight="700" fill="#8ab4f8">CLAVE: compromiso creíble</text>
+  <rect x="315" y="195" width="300" height="180" rx="18" fill="#3c222b" stroke="#ff766e" stroke-opacity=".55"/><text x="340" y="237" font-size="20" font-weight="800" fill="#ffffff">ESCALADA MUTUA</text><text x="340" y="273" font-size="16" fill="#f1d6db">Costes crecientes y riesgo</text><text x="340" y="301" font-size="16" fill="#f1d6db">de perder control del juego.</text><text x="340" y="340" font-size="14" font-weight="700" fill="#ff766e">CLAVE: vía de desescalada</text>
+</g>
+<g transform="translate(835,65)">
+<text x="0" y="20" font-size="15" font-weight="800" fill="#5ce5ed">5 PREGUNTAS ANTES DE MOVER</text>
+<g fill="#ffffff" font-size="15"><text x="0" y="62">1 · ¿El juego se repite?</text><text x="0" y="102">2 · ¿Cuál es mi alternativa real?</text><text x="0" y="142">3 · ¿Qué señal verá el otro?</text><text x="0" y="182">4 · ¿Mi compromiso es creíble?</text><text x="0" y="222">5 · ¿Cómo termina la escalada?</text></g>
+<path d="M0 260 H285" stroke="#60718a"/>
+<text x="0" y="302" font-size="15" font-weight="800" fill="#ff9b5d">REGLA PRÁCTICA</text><text x="0" y="337" font-size="15" fill="#d6deea">El poder negociador aumenta</text><text x="0" y="363" font-size="15" fill="#d6deea">cuando puedes rechazar</text><text x="0" y="389" font-size="15" fill="#d6deea">un mal acuerdo sin destruirte.</text>
+</g></g>
+</svg>
